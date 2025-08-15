@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QR Code Generator</title><link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/qrcodejs/qrcode.min.js"></script>
+    <style>
+
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>QR Code Generators</h1>
+        <input id="input" class="input" type="text" placeholder="url or text">
+        <button class="btn">QR Code yaratish</button>
+        <div id="qrcode"></div>
+        <div class="colors">
+            <label>
+                QR Code rangi
+                <input type="color" id="codeColor" value="#000000">
+            </label>
+            <label>
+                QR Code fon rangi:
+                <input type="color" id="bgColor" value="#ffffff">
+            </label>
+        </div>
+    </div>
+<script src="script.js"></script>
+</body>
+</html>
